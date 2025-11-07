@@ -1,0 +1,9 @@
+langchain
+openai
+faiss-cpu
+beautifulsoup4
+requests
+pandas
+python-dotenv
+textblob
+streamlit
